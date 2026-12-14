@@ -3,6 +3,10 @@ dist/
 .vercel/
 .next/
 
+.env
+.env.*
+!.env.example
+
 .DS_Store
 
 .vite/
